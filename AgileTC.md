@@ -40,27 +40,25 @@ import Casemgt from './components/case/casemgt'
 | oeApiPrefix | 需要转发到 oe后端的请求前缀 | string | api_dev |
 
 ### 独立使用
-用例列表：
+运行本项目，可以看到入口页，点击之后进入用例列表。如下所示。可以看到创建的用例集列表。
 ![](https://dpubstatic.udache.com/static/dpubimg/f341492d-6c63-4269-a5af-cc9a0876e20c.png)
 
-创建用例集：
+用户可以创建新的用例集，填写用例集名称、关联的需求即可。可以直接上传xmind。具体如下图所示。
 ![](https://dpubstatic.udache.com/static/dpubimg/86e558f2-b19e-4d3d-a5ac-c2fe31db8452.png)
 
-编辑用例集：
+创建完成用例集后，会直接跳转到编辑界面，如下图所示。
 ![](https://dpubstatic.udache.com/static/dpubimg/e0bd2d9b-9e40-4e49-a019-7016250b2cdd.png)
 
 编辑完成，保存用例后，可以退回列表页。此时可以创建测试任务。
 ![](https://dpubstatic.udache.com/static/dpubimg/d691794d-5f51-4d43-86c3-b5bbf38f37c4.png)
 
-创建测试任务：
+创建测试任务，需要填写相关的信息，如负责人、测试周期等。此处支持通过优先级或者自定义标签的方式过滤测试用例。
 ![](https://dpubstatic.udache.com/static/dpubimg/921db07e-17d3-4e08-a704-89ef88fae873.png)
 
-编辑测试任务：
+测试任务创建好之后，会展示在对接的用例集下面。
 ![](https://dpubstatic.udache.com/static/dpubimg/abc3f833-f60d-43f5-aee2-7a9380801fdf.png)
 
-执行测试任务：
+之后可以点击测试任务名称，通过标记图标的方式执行测试任务。
 ![](https://dpubstatic.udache.com/static/dpubimg/5bf34cff-cdf7-45b9-9627-d4cef40aab6c.png)
-
-
 
 ## FAQ
